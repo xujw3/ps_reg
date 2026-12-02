@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repository": "xujw3/ps_reg",
-  "updated_at": "2026-12-01T01:56:17.411266Z",
+  "updated_at": "2026-12-02T02:18:32.215105Z",
   "records": [
     {
       "date": "2026-08-03",
@@ -485,6 +485,10 @@
     },
     {
       "date": "2026-12-01",
+      "count": 1
+    },
+    {
+      "date": "2026-12-02",
       "count": 1
     }
   ]
